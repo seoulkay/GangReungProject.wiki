@@ -14,6 +14,7 @@ https://www.genymotion.com/#!/
 웹하드(업로드용-gimc/gimc/게스트전용로그인)
 http://webhard.gimc.kr/
 
+접수기간  2015.09.01(화) ~ 2015.11.30(월)  
 
 To Do List
 - (DONE) 안드로이드 스튜디오 설치 
@@ -22,5 +23,3 @@ To Do List
 - App Interactive(XML, Java 연결) 기초
 - App Idea 회의  
 - [제출파일](http://data.gwd.go.kr/app/app.zip)
-
-접수기간  2015.09.01(화) ~ 2015.11.30(월) D-20
