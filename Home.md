@@ -16,8 +16,8 @@ http://webhard.gimc.kr/
 
 
 To Do List
-- 안드로이드 스튜디오 설치 
-- 안드로이드 스튜디오 SDK (API 19 이상) 설치
+- (DONE) 안드로이드 스튜디오 설치 
+- (DONE) 안드로이드 스튜디오 SDK (API 19 이상) 설치
 - XML 기초 (Views, Layouts, etc...)
 - App Interactive(XML, Java 연결) 기초
 - App Idea 회의  
