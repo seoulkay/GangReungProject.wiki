@@ -13,4 +13,7 @@ To Do List
 - 안드로이드 스튜디오 SDK (API 19 이상) 설치
 - XML 기초 (Views, Layouts, etc...)
 - App Interactive(XML, Java 연결) 기초
-- App Idea 회의
+- App Idea 회의  
+
+
+접수기간  2015.09.01(화) ~ 2015.11.30(월) D-20
