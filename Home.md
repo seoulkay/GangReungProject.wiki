@@ -2,7 +2,10 @@ Welcome to the GangReungProject wiki!
 
 
 공고  
-http://campusmon.jobkorea.co.kr/Contest/Read/105285/A011  
+http://campusmon.jobkorea.co.kr/Contest/Read/105285/A011
+http://data.gwd.go.kr/app/app_contest.jsp
+웹하드(업로드용)
+http://webhard.gimc.kr/
 데이터셋  
 http://data.gwd.go.kr/openinf/sheetview.jsp?infId=OA-10306#  
 에뮬레이터  
@@ -14,6 +17,6 @@ To Do List
 - XML 기초 (Views, Layouts, etc...)
 - App Interactive(XML, Java 연결) 기초
 - App Idea 회의  
-
+- [제출파일](http://data.gwd.go.kr/app/app.zip)
 
 접수기간  2015.09.01(화) ~ 2015.11.30(월) D-20
