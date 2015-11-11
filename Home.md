@@ -3,11 +3,10 @@
 Welcome to the GangReungProject wiki!
 
 
-**공고 ** 
-http://campusmon.jobkorea.co.kr/Contest/Read/105285/A011
+**공고**
 http://data.gwd.go.kr/app/app_contest.jsp
 
-**데이터셋 ** 
+**데이터셋** 
 http://data.gwd.go.kr/openinf/sheetview.jsp?infId=OA-10306#  
 
 **웹하드(업로드용-gimc/gimc/게스트전용로그인)**
