@@ -35,6 +35,9 @@ https://www.genymotion.com/#!/
 
 https://drive.google.com/folderview?id=0B_VYfZV0F1EQZXR6OFFxQnJwVUk&usp=sharing
 
+XML Visualizer
+http://labs.udacity.com/android-visualizer/#/android/sandbox
+
 
 [To Do List]
 - (DONE) 안드로이드 스튜디오 설치 
