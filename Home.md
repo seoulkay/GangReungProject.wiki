@@ -26,4 +26,7 @@ http://webhard.gimc.kr/
 - XML 기초 (Views, Layouts, etc...)
 - App Interactive(XML, Java 연결) 기초
 - App Idea 회의  
-- [제출파일](http://data.gwd.go.kr/app/app.zip)
+- [제출파일](http://data.gwd.go.kr/app/app.zip)  
+  
+**Android play**  
+https://play.google.com/store/apps/details?id=com.klutch.kay.gangproject
