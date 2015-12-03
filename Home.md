@@ -29,4 +29,7 @@ http://webhard.gimc.kr/
 - [제출파일](http://data.gwd.go.kr/app/app.zip)  
   
 **Android play**  
-https://play.google.com/store/apps/details?id=com.klutch.kay.gangproject
+https://play.google.com/store/apps/details?id=com.klutch.kay.gangproject  
+  
+**Google Play Developer Console**  
+https://play.google.com/apps/publish/?dev_acc=18224765576303810518#AppListPlace
