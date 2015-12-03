@@ -10,8 +10,7 @@ https://developers.skplanetx.com/develop/
 **Asset generator**
 https://romannurik.github.io/AndroidAssetStudio/  
   
-IONIC  
-http://view.ionic.io/  
+**IONIC** http://view.ionic.io/  
   
-BitBucket
+**BitBucket**
 https://bitbucket.org/
