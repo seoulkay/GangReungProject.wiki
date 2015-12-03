@@ -9,5 +9,5 @@
 [8. 핀테크 태풍의 눈, 데이터](http://www.kisa.or.kr/jsp/common/downloadAction.jsp?bno=158&dno=292&fseq=2)  
 
 **아이디어**  
-현대카드 가상카드  
+현대카드 가상카드번호  
 https://www.facebook.com/video.php?v=1222427107771713&set=vb.128019947212440&type=2&theater
